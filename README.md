@@ -10,10 +10,11 @@
 | Project | Focus |
 | :--- | :--- |
 | [superset](https://github.com/kyle-chun1/superset) | Privacy-conscious fitness and training analytics; data engineering, testing, and security. |
-| [Kyle's World](https://kyleverse.me) | Interactive personal portfolio with a pixel-art globe, responsive navigation, and photography. |
-| Satellite | Computational game theory: a C++/Rcpp and Shiny poker solver, with convergence and performance validation. Solver source is private. |
-| OrderAnvil | Offline Python SDK and CLI for evaluating trading-agent reliability under simulated broker faults. |
-| [Cornell Poker Club](https://cornellpoker.com) | Club website, education, and R-based tournament calculations. |
+| [KyleVerse](https://github.com/kyle-chun1/KyleVerse-Showcase) · [live site](https://kyleverse.me) | Interactive personal portfolio with a pixel-art globe, responsive navigation, and photography. |
+| [Satellite demo](https://kyleverse.me/projects/gto-satellite) | Computational game theory: interactive recorded results from a C++/Rcpp and Shiny poker solver, with convergence and performance validation. Solver source is private. |
+| [OrderAnvil](https://github.com/kyle-chun1/OrderAnvil) | Offline Python SDK and CLI for evaluating trading-agent reliability under simulated broker faults. |
+| [Pearl Street](https://github.com/kyle-chun1/Pearl-Street) | Offline 3D golf game and launch-monitor prototype with ball-flight physics and synthetic course pin placements. |
+| [Cornell Poker Club](https://github.com/cornell-poker-club/cpc-website) · [live site](https://cornellpoker.com) | Club website, education, and R-based tournament calculations. |
 | Local / LLM Lab | Reproducible evaluations of local coding agents on a dual-GPU Ubuntu workstation. |
 
 I'm studying Biometry and Statistics at Cornell (expected December 2027), and am seeking Summer 2027 internships or Fall 2027 co-ops in quantitative research, data/software, and biotechnology.
